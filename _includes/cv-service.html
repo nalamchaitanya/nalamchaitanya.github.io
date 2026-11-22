@@ -1,0 +1,5 @@
+<ul class="activity-list service-list">
+  {% for service in site.data.service %}
+  <li><strong>{{ service.conference | escape }}</strong> <span class="entry-meta">{{ service.years | join: ', ' }}</span> — {{ service.role | downcase | escape }}</li>
+  {% endfor %}
+</ul>

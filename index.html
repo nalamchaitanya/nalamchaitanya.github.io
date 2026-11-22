@@ -2,14 +2,24 @@
 layout: single
 title: "About me"
 permalink: /
-description: "Chaitanya Nalam's research in graph algorithms, cuts, and connectivity."
+description: "Chaitanya Nalam's research in graph algorithms, combinatorial optimization, and matroid theory."
 ---
 
 {% capture biography %}{% include biography.md %}{% endcapture %}
 {{ biography | markdownify }}
 
-<h2 id="publications" class="section-title">Publications</h2>
-{% include publications.html %}
+<div class="profile-actions"><a class="download-link" href="{{ '/cv/' | relative_url }}">Curriculum vitae <span aria-hidden="true">→</span></a><a href="{{ '/assets/files/chaitanya-nalam-cv.pdf' | relative_url }}">Download CV (PDF)</a></div>
 
-<h2 id="teaching-assistance" class="section-title">Teaching Assistance</h2>
-{% include teaching.html %}
+{% include research-visit.html %}
+
+<h2 id="publications" class="section-title">Recent research</h2>
+{% include publications.html limit=3 summaries=false %}
+<p class="section-more"><a href="{{ '/publications/' | relative_url }}">All publications, manuscripts, and thesis <span aria-hidden="true">→</span></a></p>
+
+<h2 id="teaching-assistance" class="section-title">Teaching</h2>
+<p>I have been a teaching assistant for Graduate Algorithms and Foundations of Computer Science at Michigan.</p>
+<p class="section-more"><a href="{{ '/teaching/' | relative_url }}">Courses and teaching terms <span aria-hidden="true">→</span></a></p>
+
+<h2 id="service" class="section-title">Service</h2>
+<p>I have served as an external reviewer for SODA, ITCS, ICALP, and ESA.</p>
+<p class="section-more"><a href="{{ '/service/' | relative_url }}">Reviewing and workshops <span aria-hidden="true">→</span></a></p>

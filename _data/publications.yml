@@ -1,24 +1,103 @@
-- title: "Joins and ear decompositions beyond graphic matroids"
+- id: "minimum-bipartite-dijoin"
+  group: "manuscript"
+  year: 2026
+  title: "Breaking the *O(mn)* Barrier for Minimum Bipartite Dijoin via Dynamic and Local Graph Algorithms"
+  authors:
+    - "Chaitanya Nalam"
+    - "Thatchaphol Saranurak"
+  venue: "Submitted to STOC 2027"
+  url: "https://github.com/sigact-stoc/stoc2027/releases/download/papers-2/1720.pdf"
+  link_label: "PDF"
+  summary: "Breaks the 33-year-old O(mn) time bound for minimum bipartite dijoin using a relaxation of Frank’s end decomposition, local flow and edge-coloring techniques, and dynamic matching under contractions. The improvement also applies to maximum joins, cycle-code covering radius, and minimum even-ear decompositions in bipartite graphs."
+
+- id: "online-transportation"
+  group: "manuscript"
+  year: 2026
+  title: "A *(4m − 5)*-Competitive Deterministic Algorithm for Online Transportation"
+  authors:
+    - "Aditya Anand"
+    - "Jonathan Conroy"
+    - "Ian DeHaan"
+    - "Gary Hoppenworth"
+    - "Chaitanya Nalam"
+    - "Milind Prabhu"
+  venue: "Submitted to STOC 2027"
+  url: "https://github.com/sigact-stoc/stoc2027/releases/download/papers-2/1195.pdf"
+  link_label: "PDF"
+
+- id: "joins-matroids"
+  group: "manuscript"
+  year: 2026
+  title: "Joins and ear decompositions beyond graphic matroids"
+  authors:
+    - "Yuhang Bai"
+    - "Kristóf Bérczi"
+    - "Chaitanya Nalam"
   venue: "Preprint, 2026"
   url: "https://arxiv.org/abs/2608.01059"
+  link_label: "arXiv"
+  summary: "Establishes hardness results and comparison bounds for joins and ear decompositions in matroids, including a bound for regular matroids via Seymour’s decomposition."
 
-- title: "Finding Small Dijoins in Transitive Closure Time"
+- id: "small-dijoins"
+  group: "conference"
+  year: 2025
+  title: "Finding Small Dijoins in Transitive Closure Time"
+  authors:
+    - "Chaitanya Nalam"
+    - "Thatchaphol Saranurak"
   venue: "FSTTCS 2025"
-  url: "https://drops.dagstuhl.de/storage/00lipics/lipics-vol360-fsttcs2025/LIPIcs.FSTTCS.2025.46/LIPIcs.FSTTCS.2025.46.pdf"
+  url: "https://doi.org/10.4230/LIPIcs.FSTTCS.2025.46"
+  link_label: "Paper"
+  summary: "Finds a minimum dijoin in time proportional to its size and the time for transitive closure, with an extension to weighted dijoins."
 
-- title: "Deterministic Vertex Connectivity via Common-Neighborhood Clustering and Pseudorandomness"
+- id: "deterministic-vertex-connectivity"
+  group: "conference"
+  year: 2025
+  title: "Deterministic Vertex Connectivity via Common-Neighborhood Clustering and Pseudorandomness"
+  authors:
+    - "Yonggang Jiang"
+    - "Chaitanya Nalam"
+    - "Thatchaphol Saranurak"
+    - "Sorrachai Yingchareonthawornchai"
   venue: "STOC 2025"
   url: "https://arxiv.org/abs/2503.20985"
+  link_label: "arXiv"
+  summary: "Develops deterministic vertex connectivity algorithms for vertex-weighted graphs, including directed graphs, using common-neighborhood clustering and pseudorandomness. Gives faster bounds for unweighted undirected graphs."
 
-- title: "Maximal *k*-edge-connected partition in weighted graphs via local random contraction"
+- id: "local-random-contraction"
+  group: "conference"
+  year: 2023
+  title: "Maximal *k*-Edge-Connected Subgraphs in Weighted Graphs via Local Random Contraction"
+  authors:
+    - "Chaitanya Nalam"
+    - "Thatchaphol Saranurak"
   venue: "SODA 2023"
   url: "https://arxiv.org/abs/2302.02290"
+  link_label: "arXiv"
   video: "https://youtu.be/WApMGUwnLfw"
+  summary: "Gives faster algorithms for maximal k-edge-connected subgraphs in weighted undirected graphs using local cut algorithms with exact cut-value guarantees."
 
-- title: "Vertex cover in the sliding window model"
-  venue: "Master's thesis"
-  url: "https://www.proquest.com/docunavailable/2616648826/fulltextPDF/834DE8C2A1494A4APQ/1?accountid=14667"
+- id: "masters-thesis"
+  group: "other"
+  year: 2021
+  title: "Vertex cover in the sliding window model"
+  authors:
+    - "Chaitanya Nalam"
+  venue: "Master’s thesis, Rutgers University, 2021"
+  url: "https://rucore.libraries.rutgers.edu/rutgers-lib/66767/"
+  link_label: "Thesis"
+  summary: "Master’s research advised by Sepehr Assadi at Rutgers University, New Brunswick."
 
-- title: "Computerized detection and semantic characterization of trends in digital media content"
-  venue: "Internship at Adobe"
+- id: "digital-media-trends-patent"
+  group: "other"
+  year: 2019
+  title: "Computerized detection and semantic characterization of trends in digital media content"
+  authors:
+    - "Prakhar Gupta"
+    - "Nalam V S S Krishna Chaitanya"
+    - "Debraj Basu"
+    - "Aayush Ojha"
+  venue: "US Patent 10,515,379 · Granted 2019"
   url: "https://patents.google.com/patent/US10515379B2/en"
+  link_label: "Patent"
+  summary: "Patent arising from research on personalized trend recommendations during an internship at Adobe. Granted on 24 December 2019."

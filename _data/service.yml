@@ -1,0 +1,15 @@
+- conference: "ITCS"
+  years: [2026, 2025]
+  role: "External reviewer"
+
+- conference: "SODA"
+  years: [2025]
+  role: "External reviewer"
+
+- conference: "ICALP"
+  years: [2025, 2024]
+  role: "External reviewer"
+
+- conference: "ESA"
+  years: [2024]
+  role: "External reviewer"

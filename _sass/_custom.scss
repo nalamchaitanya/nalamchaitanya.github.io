@@ -4,25 +4,142 @@
   object-fit: cover;
 }
 
-.publication-list,
-.teaching-list {
-  padding-left: 1.35em;
+/* Quiet academic typography; section labels stay distinct from entry titles. */
+.page__content {
+  p { text-align: left; }
+  a { color: #205b78; text-underline-offset: 0.16em; }
+  a:hover { color: #123c53; }
+  .section-title {
+    margin: 2.2em 0 1.2em;
+    padding-bottom: 0.65em;
+    border-bottom: 1px solid #cbd8df;
+    color: #22546d;
+    font-size: 0.79em;
+    line-height: 1.4;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+  .page-intro { color: #52616b; line-height: 1.65; }
+  .entry-meta { color: #5d6870; font-size: 0.88em; }
+}
 
-  li {
-    margin-bottom: 1.25em;
-    padding-left: 0.2em;
+.publication-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  > li {
+    margin: 0 0 1.5em;
+    padding: 0 0 1.5em;
+    border-bottom: 1px solid #e8edf0;
+    &:last-child { padding-bottom: 0; border: 0; }
   }
 }
 
-.page__content .section-title {
-  margin-top: 1.6em;
-  padding-bottom: 0;
-  border: 0;
-  font-size: $type-size-3;
+.page__content .publication {
+  .publication-title {
+    margin: 0 0 0.4em;
+    font-size: 1.02em;
+    line-height: 1.5;
+    font-weight: 650;
+    a { color: #222e38; text-decoration: none; }
+    a:hover, a:focus-visible { color: #205b78; text-decoration: underline; }
+  }
+  .publication-authors { margin: 0 0 0.6em; font-size: 0.86em; line-height: 1.65; color: #52616b; }
+  .publication-authors strong { font-weight: 600; color: #303c45; }
+  .publication-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55em 1em;
+    margin: 0;
+    font-size: 0.78em;
+    a { white-space: nowrap; }
+  }
+  .publication-venue {
+    display: inline-block;
+    padding: 0.22em 0.65em;
+    border-radius: 3px;
+    background: #eaf1f5;
+    color: #254e64;
+    font-weight: 600;
+  }
+  .publication-venue--manuscript { background: #f1f2f3; color: #48535c; }
+  .publication-summary { margin: 0.8em 0 0; font-size: 0.9em; line-height: 1.65; color: #52616b; }
 }
 
-.page__content p {
-  text-align: justify;
+.profile-actions, .page-jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8em 1.4em;
+  margin: 1.4em 0 1.8em;
+  font-size: 0.85em;
+}
+.page__content .download-link {
+  display: inline-flex;
+  gap: 0.6em;
+  align-items: center;
+  padding: 0.65em 1em;
+  border: 1px solid #b9cbd5;
+  border-radius: 4px;
+  color: #174868;
+  background: #f7fafb;
+  font-weight: 600;
+  text-decoration: none;
+  &:hover { background: #eaf1f5; }
+  .file-type { font-weight: 400; }
+}
+.page__content .section-more { font-size: 0.85em; margin-top: 1em; }
+
+.page__content .research-visit {
+  margin: 1.8em 0 2em;
+  padding: 1.1em 1.3em;
+  border-left: 3px solid #3e778f;
+  background: #f4f8fa;
+  border-radius: 0 4px 4px 0;
+  .eyebrow { font-size: 0.72em; color: #22546d; letter-spacing: 0.04em; margin: 0 0 0.6em; }
+  h2 { margin: 0 0 0.5em; padding: 0; border: 0; font-size: 1em; line-height: 1.45; color: #243d4c; }
+  p { font-size: 0.87em; margin: 0 0 0.8em; }
+  .entry-meta { font-size: 0.75em; margin: 0; }
+}
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: 7.5em minmax(0, 1fr);
+  column-gap: 1.2em;
+  padding: 0 0 1.25em;
+  margin-bottom: 1.25em;
+  border-bottom: 1px solid #e8edf0;
+  .cv-date { color: #64717a; font-size: 0.77em; padding-top: 0.25em; }
+  .cv-details {
+    h3 { margin: 0 0 0.45em; font-size: 0.98em; line-height: 1.5; color: #263843; }
+    p { font-size: 0.88em; margin: 0 0 0.45em; line-height: 1.65; }
+    .entry-meta { font-size: 0.8em; }
+    p:last-child { margin-bottom: 0; }
+  }
+}
+.activity-list, .teaching-list { padding-left: 1.15em; }
+.activity-list > li, .teaching-list > li { margin-bottom: 1em; padding-left: 0.2em; }
+.page__content .workshop-list {
+  list-style: none;
+  padding: 0;
+  > li { padding: 0 0 1.3em; margin-bottom: 1.3em; border-bottom: 1px solid #e8edf0; }
+  h3 { font-size: 1em; line-height: 1.5; margin: 0 0 0.45em; }
+  p { font-size: 0.9em; margin: 0 0 0.4em; }
+}
+.page__content .skills-list {
+  dt { margin-top: 1em; font-size: 0.9em; }
+  dd { margin: 0.25em 0 0; font-size: 0.9em; line-height: 1.6; }
+}
+@media screen and (min-width: 925px) {
+  /* Use the unused right gutter for readable paper titles and CV entries. */
+  .page { padding-right: 4%; }
+}
+@media screen and (max-width: 600px) {
+  .cv-entry { grid-template-columns: minmax(0, 1fr); gap: 0.4em; }
+  .page__content .research-visit { padding: 1em; }
+  .profile-actions, .page-jump-links { gap: 0.8em 1em; }
 }
 
 .page__content,

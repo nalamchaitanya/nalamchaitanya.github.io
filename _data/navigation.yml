@@ -4,4 +4,8 @@ main:
   - title: "Publications"
     url: /publications/
   - title: "Teaching"
-    url: /#teaching-assistance
+    url: /teaching/
+  - title: "Service & Activities"
+    url: /service/
+  - title: "CV"
+    url: /assets/files/chaitanya-nalam-cv.pdf

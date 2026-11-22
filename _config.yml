@@ -3,7 +3,7 @@ locale: "en-US"
 title: "Chaitanya Nalam"
 title_separator: "-"
 name: "Chaitanya Nalam"
-description: "Chaitanya Nalam — graph algorithms, cuts, and connectivity."
+description: "Chaitanya Nalam — graph algorithms, combinatorial optimization, and matroid theory."
 url: "https://nalamchaitanya.github.io"
 baseurl: ""
 repository: "nalamchaitanya/nalamchaitanya.github.io"
@@ -16,6 +16,8 @@ author:
   employer_url: "https://cse.engin.umich.edu/"
   # Plain text revealed when the Email control is opened.
   email_display: "nalamchaitanya at gmail"
+  bio: "PhD student · Computer Science"
+  cv: "/assets/files/chaitanya-nalam-cv.pdf"
   github: "nalamchaitanya"
   linkedin: "nalamchaitanya"
 
