@@ -6,7 +6,7 @@
     - "Chaitanya Nalam"
     - "Thatchaphol Saranurak"
   venue: "Submitted to STOC 2027"
-  url: "https://github.com/sigact-stoc/stoc2027/releases/download/papers-2/1720.pdf"
+  url: "/assets/files/minimum-bipartite-dijoin.pdf"
   link_label: "PDF"
   summary: "Breaks the 33-year-old O(mn) time bound for minimum bipartite dijoin using a relaxation of Frank’s end decomposition, local flow and edge-coloring techniques, and dynamic matching under contractions. The improvement also applies to maximum joins, cycle-code covering radius, and minimum even-ear decompositions in bipartite graphs."
 
